@@ -148,6 +148,10 @@ store. The merchant's run the real modules against canned Admin API responses
 `merchant/scripts/smoke_live.py` is their live counterpart. None of these scripts needs an
 Anthropic key.
 
+## Related Resources & Ecosystem
+
+- **[Craftsman Agent Custom Store](https://craftsman-agent.aiagenta2z.com/)**: Design-to-manufacturing Etsy-style platform for commerce agents to create and order custom make-to-order products (3D figurines, jewelry, car wraps, custom toys). Connect via [Designer MCP](https://craftsman-agent.aiagenta2z.com/mcp) and [Store MCP](https://craftsman-store.aiagenta2z.com/mcp).
+
 ## License
 
 Apache-2.0. This repository includes code from
